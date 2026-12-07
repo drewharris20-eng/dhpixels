@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Anchor | Meditation App Commercial | DH Pixels</title>
+<meta name="description" content="Behind the scenes of Anchor, a meditation app commercial about the six seconds between finding your calm and checking your phone.">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800;900&display=swap" rel="stylesheet">
+
+<style>
+:root{
+  --black:#050505;
+  --ink:#0e0e10;
+  --ink2:#111114;
+  --ink3:#17171a;
+  --white:#f4f4f2;
+  --muted:rgba(255,255,255,.70);
+  --soft:rgba(255,255,255,.48);
+  --line:rgba(255,255,255,.10);
+  --lineStrong:rgba(255,255,255,.16);
+  --red:#d11a2a;
+  --redBright:#f1322d;
+  --shadow:0 32px 90px rgba(0,0,0,.45);
+  --max:1320px;
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth;background:var(--black)}
+body{
+  background:
+    radial-gradient(circle at 86% 8%,rgba(209,26,42,.12),transparent 34rem),
+    radial-gradient(circle at 8% 14%,rgba(255,255,255,.035),transparent 28rem),
+    #050505;
+  color:var(--white);
+  font-family:Inter,Arial,Helvetica,sans-serif;
+  overflow-x:hidden;
+  -webkit-font-smoothing:antialiased;
+}
+a{color:inherit;text-decoration:none}
+img{display:block;width:100%}
+.wrap,.section-inner{width:min(var(--max),calc(100% - 36px));margin:0 auto}
+
+.nav{position:absolute;top:0;left:0;width:100%;height:72px;z-index:120;padding:14px 20px;display:flex;align-items:center;justify-content:space-between;background:linear-gradient(90deg,rgba(0,0,0,.52),rgba(0,0,0,.18) 52%,rgba(209,26,42,.18));backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border-bottom:1px solid rgba(255,255,255,.08)}
+.brand{display:flex;align-items:center;gap:10px;text-transform:uppercase;font-weight:900;letter-spacing:3.5px;font-size:12px}.brand-mark{width:34px;height:34px;display:grid;place-items:center;border:1px solid rgba(255,255,255,.75);background:rgba(0,0,0,.2);letter-spacing:0}.menu-check{position:fixed;opacity:0;pointer-events:none}.menu-button{width:46px;height:46px;border:1px solid rgba(255,255,255,.28);background:rgba(0,0,0,.22);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);display:grid;place-items:center;cursor:pointer;transition:.25s ease}.menu-button:hover,.close-button:hover{background:var(--red);border-color:var(--red)}.menu-lines{width:22px;display:grid;gap:6px}.menu-lines span{height:2px;background:#fff;display:block}.menu-overlay{position:fixed;inset:0;z-index:180;background:rgba(0,0,0,.74);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);opacity:0;pointer-events:none;transition:.3s ease}.side-menu{position:fixed;top:0;right:0;z-index:190;width:min(600px,92vw);height:100vh;padding:22px;background:radial-gradient(circle at 90% 10%,rgba(209,26,42,.2),transparent 38%),linear-gradient(135deg,rgba(209,26,42,.13),rgba(0,0,0,0) 42%),#070707;border-left:1px solid rgba(255,255,255,.12);box-shadow:-25px 0 80px rgba(0,0,0,.7);transform:translateX(105%);transition:.4s cubic-bezier(.19,1,.22,1);overflow-y:auto}.menu-check:checked ~ .menu-overlay{opacity:1;pointer-events:auto}.menu-check:checked ~ .side-menu{transform:translateX(0)}.side-head{display:flex;justify-content:space-between;gap:18px;margin-bottom:22px}.side-kicker{font-size:10px;letter-spacing:2.4px;text-transform:uppercase;color:rgba(255,255,255,.58);font-weight:900}.side-title{margin-top:8px;font-size:34px;line-height:.95;text-transform:uppercase;letter-spacing:-1px;font-weight:950}.close-button{width:46px;height:46px;border:1px solid rgba(255,255,255,.2);display:grid;place-items:center;font-size:30px;cursor:pointer;transition:.25s ease}.side-grid{display:grid;gap:10px}.side-link{min-height:76px;display:grid;grid-template-columns:44px 1fr;gap:14px;align-items:center;padding:14px;border:1px solid rgba(255,255,255,.1);background:rgba(255,255,255,.035);transition:.25s ease}.side-link:hover{background:rgba(209,26,42,.12);border-color:rgba(209,26,42,.65)}.side-icon{width:44px;height:44px;display:grid;place-items:center;border:1px solid rgba(255,255,255,.14);color:var(--redBright);font-size:20px}.side-link strong{display:block;font-size:24px;line-height:1;text-transform:uppercase;letter-spacing:-.6px}.side-link span{display:block;margin-top:6px;font-size:10px;letter-spacing:1.2px;text-transform:uppercase;color:rgba(255,255,255,.55)}.side-footer{margin-top:22px;padding-top:20px;border-top:1px solid rgba(255,255,255,.12);color:rgba(255,255,255,.72);line-height:1.75;font-size:13px}.call-cta{display:inline-flex;margin-top:14px;padding:12px 16px;border:1px solid rgba(255,255,255,.46);text-transform:uppercase;font-size:10px;letter-spacing:1.5px;font-weight:900}
+
+.hero{min-height:96vh;position:relative;display:flex;align-items:flex-end;padding:150px 0 70px;overflow:hidden;background:#050505}.hero-bg{position:absolute;inset:0;background-image:none;background-size:cover;background-position:center 35%;transform:scale(1.04);opacity:.78}.hero:before{content:"";position:absolute;inset:0;background:radial-gradient(circle at 78% 20%,rgba(209,26,42,.30),transparent 34%),linear-gradient(90deg,rgba(0,0,0,.96),rgba(0,0,0,.62),rgba(0,0,0,.88)),linear-gradient(180deg,rgba(0,0,0,.10),rgba(0,0,0,.95));z-index:1}.hero:after{content:"";position:absolute;inset:0;z-index:1;background-image:linear-gradient(rgba(255,255,255,.035) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.035) 1px,transparent 1px);background-size:86px 86px;opacity:.09}.hero-inner{position:relative;z-index:2;width:min(var(--max),calc(100% - 36px));margin:0 auto}.kicker-row{display:inline-flex;align-items:center;gap:12px;padding:9px 12px;border:1px solid rgba(255,255,255,.14);background:rgba(0,0,0,.32);backdrop-filter:blur(14px);margin-bottom:18px}.kicker-dot{width:7px;height:7px;background:var(--redBright);border-radius:50%;box-shadow:0 0 18px rgba(241,50,45,.9)}.kicker{font-size:11px;letter-spacing:2.4px;text-transform:uppercase;color:rgba(255,255,255,.72);font-weight:900}h1,h2,h3{text-transform:uppercase;font-weight:950}h1{font-size:clamp(54px,8vw,118px);line-height:.86;letter-spacing:-5px;max-width:1050px}.red{color:var(--redBright)}.hero-bottom{margin-top:24px;display:grid;grid-template-columns:minmax(0,680px) auto;gap:48px;align-items:end}.hero-copy{color:rgba(255,255,255,.82);line-height:1.62;font-size:clamp(15px,1.1vw,18px);max-width:680px}.stat-row{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;min-width:420px}.stat{border:1px solid var(--line);background:rgba(17,17,20,.66);border-radius:22px;padding:18px}.stat strong{display:block;color:var(--redBright);font-size:30px;line-height:1}.stat span{display:block;margin-top:8px;color:rgba(255,255,255,.56);font-size:10px;letter-spacing:1.5px;text-transform:uppercase;font-weight:900}
+
+.section,.video-section{padding:96px 0;border-top:1px solid rgba(255,255,255,.08);position:relative;overflow:hidden}.section.alt{background:radial-gradient(circle at 80% 20%,rgba(209,26,42,.10),transparent 34rem),#080808}.mark{width:13px;height:13px;border-top:2px solid var(--redBright);border-left:2px solid var(--redBright);margin-bottom:22px}.eyebrow{font-size:12px;letter-spacing:3px;text-transform:uppercase;color:var(--redBright);font-weight:900}.copy{color:var(--muted);line-height:1.72;font-size:16px;max-width:720px}h2{font-size:clamp(40px,5.7vw,82px);line-height:.9;letter-spacing:-3.5px}h3{font-size:clamp(23px,2.8vw,38px);line-height:.96;letter-spacing:-1.4px}.video-head,.gallery-head{width:min(var(--max),calc(100% - 36px));margin:0 auto 40px;display:grid;grid-template-columns:.78fr 1.22fr;gap:46px;align-items:end}.video-frame-full{width:min(1500px,calc(100% - 36px));margin:0 auto;aspect-ratio:16/9;background:#000;border:1px solid var(--lineStrong);position:relative;overflow:hidden;border-radius:34px;box-shadow:0 40px 110px rgba(0,0,0,.55)}.video-frame-full iframe{position:absolute;inset:0;width:100%;height:100%;border:0}.video-meta{width:min(var(--max),calc(100% - 36px));margin:28px auto 0;display:grid;grid-template-columns:repeat(3,1fr);gap:14px}.meta-card{border:1px solid var(--line);background:linear-gradient(180deg,#151518,#0d0d0f);border-radius:24px;padding:20px;color:var(--muted);font-size:14px;line-height:1.55}.meta-card strong{display:block;color:#fff;text-transform:uppercase;letter-spacing:1.5px;font-size:11px;margin-bottom:6px}
+
+.story-layout{display:grid;grid-template-columns:.82fr 1.18fr;gap:60px;align-items:start}.story-sticky{position:sticky;top:90px}.story-body{display:grid;gap:20px}.story-block{border:1px solid var(--line);background:linear-gradient(180deg,#151518,#0d0d0f);border-radius:28px;padding:26px;box-shadow:0 20px 60px rgba(0,0,0,.25)}.story-block p{color:rgba(255,255,255,.76);line-height:1.82;font-size:16px}.story-block strong{color:#fff}.pull-quote{margin-top:34px;padding:30px;border:1px solid var(--lineStrong);background:radial-gradient(circle at top right,rgba(209,26,42,.16),transparent 28rem),#0f0f0f;border-radius:28px;color:#fff;font-size:clamp(26px,3.3vw,44px);line-height:.98;letter-spacing:-2px;text-transform:uppercase;font-weight:950}
+
+.storyboard-section{background:radial-gradient(circle at 80% 20%,rgba(209,26,42,.16),transparent 34%),#0a0a0a}.storyboard-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:22px;align-items:stretch}.storyboard-copy{border:1px solid var(--line);background:linear-gradient(135deg,rgba(209,26,42,.14),rgba(255,255,255,0) 42%),#0f0f0f;border-radius:34px;padding:42px;min-height:450px;position:relative;overflow:hidden;display:flex;flex-direction:column;justify-content:space-between}.storyboard-copy:before{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(255,255,255,.035) 1px,transparent 1px),linear-gradient(180deg,rgba(255,255,255,.025) 1px,transparent 1px);background-size:54px 54px;opacity:.4}.storyboard-copy>*{position:relative;z-index:2}.storyboard-visual{min-height:450px;border:1px solid var(--line);border-radius:34px;background:linear-gradient(180deg,rgba(0,0,0,.08),rgba(0,0,0,.88)),none;background-size:cover;background-position:center;box-shadow:var(--shadow)}.board-list{list-style:none;display:grid;gap:12px;margin-top:28px}.board-list li{color:rgba(255,255,255,.72);line-height:1.55;font-size:14px;border-top:1px solid rgba(255,255,255,.12);padding-top:12px}.board-list strong{color:#fff}
+
+.gallery{display:grid;grid-template-columns:repeat(12,1fr);gap:20px}.photo-card{min-height:420px;border:1px solid var(--line);background-size:cover;background-position:center;position:relative;overflow:hidden;box-shadow:0 24px 70px rgba(0,0,0,.35);border-radius:30px;transition:.25s ease}.photo-card:hover{transform:translateY(-4px);border-color:rgba(209,26,42,.34)}.photo-card:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,0),rgba(0,0,0,.55));opacity:.65}.hero-photo{grid-column:span 7;min-height:720px}.tall{grid-column:span 5;min-height:720px}.half{grid-column:span 6}.third{grid-column:span 4;min-height:360px}.wide{grid-column:span 8;min-height:460px}.small{grid-column:span 4;min-height:460px}.p1{background-image:none}.p2{background-image:none}.p3{background-image:none}.p4{background-image:none}.p5{background-image:none}.p6{background-image:none}.p7{background-image:none}.p8{background-image:none}
+
+.process-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}.process-card{min-height:300px;background:linear-gradient(180deg,#151518,#0d0d0f);border:1px solid var(--line);border-radius:28px;padding:30px;transition:.25s ease;box-shadow:0 20px 60px rgba(0,0,0,.32)}.process-card:hover{transform:translateY(-5px);border-color:rgba(209,26,42,.54)}.number{color:var(--redBright);font-size:12px;letter-spacing:2px;font-weight:900;margin-bottom:68px}.process-card p{margin-top:12px;color:var(--muted);line-height:1.6;font-size:14px}
+
+.cta{padding:110px 0;text-align:center;background:radial-gradient(circle at 80% 35%,rgba(209,26,42,.22),transparent 34%),linear-gradient(135deg,#050505,#0a0a0a);border-top:1px solid var(--line)}.cta-inner{width:min(1000px,calc(100% - 36px));margin:0 auto}.cta h2{font-size:clamp(46px,7.5vw,98px)}.cta .copy{margin:24px auto 34px}.btn{display:inline-flex;align-items:center;justify-content:center;border:1px solid var(--lineStrong);padding:15px 22px;min-height:52px;font-size:11px;letter-spacing:1.8px;text-transform:uppercase;font-weight:900;transition:.25s ease;background:rgba(255,255,255,.06);color:#fff;cursor:pointer;font-family:inherit}.btn.primary,.btn-red{background:var(--red);border-color:var(--red);box-shadow:0 18px 44px rgba(209,26,42,.24)}.btn:hover{transform:translateY(-2px);background:#fff;color:#050505;border-color:#fff}
+
+.contact-wrap{padding:92px 0;background:radial-gradient(circle at 82% 12%,rgba(209,26,42,.18),transparent 38%),linear-gradient(135deg,#050505,#0b0b0b);border-top:1px solid var(--line)}.contact-card{width:min(var(--max),calc(100% - 36px));margin:auto;border:1px solid var(--lineStrong);background:radial-gradient(circle at top right,rgba(209,26,42,.16),transparent 28rem),linear-gradient(180deg,#111114,#090909);padding:clamp(32px,7vw,76px);overflow:hidden;border-radius:42px;box-shadow:0 36px 110px rgba(0,0,0,.55);position:relative}.contact-card:after{content:"DH";position:absolute;right:-18px;bottom:-42px;font-size:clamp(8rem,20vw,18rem);font-weight:950;letter-spacing:-.12em;color:rgba(255,255,255,.04);pointer-events:none}.modal-contact-copy{position:relative;z-index:2;max-width:850px}.contact-card h2{font-size:clamp(42px,6vw,86px);line-height:.90;letter-spacing:-3.4px;text-transform:uppercase}.actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}.footer{padding:30px 0;border-top:1px solid var(--line);color:var(--soft);font-size:12px;letter-spacing:1.8px;text-transform:uppercase;background:#050505}.footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
+
+.modalOverlay{position:fixed;inset:0;z-index:220;display:none;align-items:center;justify-content:center;padding:24px;background:rgba(0,0,0,.78);backdrop-filter:blur(10px)}.modalOverlay.active{display:flex}.quoteModal{width:min(880px,100%);background:#111114;color:#fff;border-radius:46px;padding:clamp(28px,5vw,52px);box-shadow:0 40px 120px rgba(0,0,0,.62);position:relative;border:1px solid var(--lineStrong)}.closeModal{position:absolute;right:26px;top:26px;width:70px;height:70px;border-radius:50%;border:1px solid var(--lineStrong);background:#050505;color:#fff;font-size:2.4rem;line-height:1;cursor:pointer;font-weight:500}.modalKicker{color:var(--redBright);font-weight:950;letter-spacing:.18em;text-transform:uppercase;font-size:.88rem;margin-bottom:22px}.quoteModal h2{font-size:clamp(2.7rem,7vw,5.6rem);line-height:.92;letter-spacing:-.085em;color:#fff;max-width:720px;margin:0}.modalCopy{color:var(--muted);line-height:1.55;font-size:clamp(1.04rem,2vw,1.28rem);max-width:720px;margin:24px 0 28px}.contactOptions{display:grid;gap:14px}.contactOption{min-height:76px;border:1px solid var(--lineStrong);background:rgba(255,255,255,.055);border-radius:24px;display:flex;align-items:center;justify-content:space-between;gap:18px;padding:0 28px;font-weight:950;font-size:1.18rem;color:#fff;transition:.2s ease}.contactOption:hover{background:rgba(209,26,42,.14);border-color:rgba(209,26,42,.36);transform:translateY(-2px)}.contactOption span{color:var(--muted);font-size:1rem;text-align:right}
+
+@media(max-width:1000px){.hero-bottom,.video-head,.story-layout,.storyboard-grid,.gallery-head{grid-template-columns:1fr}.stat-row{min-width:0}.video-meta{grid-template-columns:1fr}.process-grid{grid-template-columns:repeat(2,1fr)}.gallery{grid-template-columns:1fr;gap:18px}.photo-card,.hero-photo,.tall,.half,.third,.wide,.small{grid-column:span 1;min-height:520px}.story-sticky{position:relative;top:auto}}
+@media(max-width:700px){.nav{position:fixed;height:66px;padding:10px 14px;z-index:120}.brand{font-size:10px;letter-spacing:2px}.brand-mark{width:32px;height:32px}.menu-button,.close-button{width:44px;height:44px}.side-menu{width:100vw;max-width:100vw;height:100dvh;padding:18px 14px max(18px,env(safe-area-inset-bottom));border-left:0;box-shadow:none}.side-link{min-height:66px;grid-template-columns:38px minmax(0,1fr);gap:12px;padding:12px}.side-icon{width:38px;height:38px;font-size:17px}.side-link strong{font-size:clamp(18px,6vw,23px)}.side-link span{font-size:9px;letter-spacing:.9px}.hero{min-height:92vh;padding:120px 0 50px}h1{font-size:clamp(52px,16vw,84px);letter-spacing:-3px}h2{letter-spacing:-2px}.hero-bottom{gap:24px}.stat-row,.process-grid{grid-template-columns:1fr}.section,.video-section{padding:76px 0}.video-frame-full{aspect-ratio:16/10}.storyboard-copy,.process-card{padding:26px}.storyboard-visual{min-height:340px}.photo-card,.hero-photo,.tall,.half,.third,.wide,.small{min-height:360px}.cta{padding:86px 0}.btn,.actions{width:100%;display:grid}.contactOption{display:grid;justify-content:stretch;min-height:auto;padding:18px;font-size:1.05rem}.contactOption span{text-align:left}.quoteModal{border-radius:32px;padding-top:86px}.closeModal{width:54px;height:54px;font-size:1.9rem;right:20px;top:20px}}
+.hero-bg{background:repeating-radial-gradient(circle at 78% 32%,transparent 0 36px,#ffb4a83b 37px,transparent 39px),radial-gradient(circle at 78% 32%,#eb7655,#742529 24%,#090909 62%)}.hero:before{background:linear-gradient(25deg,#020202 10%,#050505a8 49%,transparent 90%)}.slot{display:grid;place-items:center;background:radial-gradient(ellipse at top right,#33191c,#101010 70%);color:#ccc;font:700 12px Arial;letter-spacing:2px;text-transform:uppercase;text-align:center}.slot:after{display:none}.gallery .slot{min-height:clamp(150px,23vw,350px)}h1{font-size:min(7.6vw,110px)}@media(max-width:750px){h1{font-size:12vw;letter-spacing:-.055em}.hero-bottom{min-width:0}.stat-row{max-width:100%}} .hero-bg{background:none;opacity:1;transform:none}.hero-bg img{width:100%;height:100%;object-fit:cover;object-position:50% 5%}.hero:before{background:linear-gradient(90deg,#000b,transparent 78%),linear-gradient(0deg,#000e,transparent 54%)}h1{font-size:min(6vw,96px);letter-spacing:-.055em}.frames,.crew{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}.frames{width:min(1500px,100% - 36px);margin:auto}.frames img,.crew img,.monitor img{display:block;width:100%;border-radius:18px;object-fit:cover}.monitor{align-self:center}.crew{grid-template-columns:36fr 64fr}.crew img{height:100%;min-height:0}.crew img:first-child{grid-row:span 2;object-position:35% top}.crew img:nth-child(2),.crew img:nth-child(3){aspect-ratio:2/1;object-position:center 10%}.crew img:nth-child(4){grid-column:span 2;aspect-ratio:2/1;object-position:center 32%}.crew img:last-child{grid-column:span 2;aspect-ratio:2/1;object-position:center 42%}
+@media(max-width:760px){.hero{padding:86vw 0 32px;min-height:0}.hero-bg{height:103vw;top:55px}.hero-bg img{object-position:44% 50%}.hero:before{background:linear-gradient(transparent 62vw,#050505 103vw)}h1{font-size:10vw}.stat-row{display:grid;grid-template-columns:repeat(3,1fr);gap:6px}.stat{padding:11px;min-width:0}.stat span{font-size:9px}.frames,.crew{display:flex;flex-direction:column;gap:12px}.crew img:nth-child(n){height:auto;aspect-ratio:auto}.kicker{letter-spacing:1px}}
+.hero-bg:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,.24),rgba(0,0,0,.27) 60%,#050505);pointer-events:none}</style>
+</head>
+
+<body>
+<input class="menu-check" type="checkbox" id="menu-check">
+<label class="menu-overlay" for="menu-check"></label>
+
+<aside class="side-menu">
+  <div class="side-head"><div><div class="side-kicker">Navigation</div><div class="side-title">DH Pixels</div></div><label class="close-button" for="menu-check">&times;</label></div>
+  <nav class="side-grid">
+    <a class="side-link" href="index.html"><div class="side-icon">⌂</div><div><strong>Home</strong><span>Cinematic video production</span></div></a>
+    <a class="side-link" href="index.html#about"><div class="side-icon">◎</div><div><strong>About</strong><span>Story first production</span></div></a>
+    <a class="side-link" href="index.html#services"><div class="side-icon">✦</div><div><strong>Services</strong><span>Commercials, brand films, post</span></div></a>
+    <a class="side-link" href="dhpixels_services_packages_page.html#packages"><div class="side-icon">$</div><div><strong>Packages + Pricing</strong><span>Service packages and starting ranges</span></div></a>
+    <a class="side-link" href="index.html#portfolio"><div class="side-icon">▣</div><div><strong>Portfolio</strong><span>Selected films and campaigns</span></div></a>
+    <a class="side-link" href="brand-film.html"><div class="side-icon">▥</div><div><strong>Brand Film</strong><span>Reside Home Loans story</span></div></a>
+    <a class="side-link" href="scala.html"><div class="side-icon">◇</div><div><strong>Scala</strong><span>Public art documentary</span></div></a>
+    <a class="side-link" href="how-it-works.html"><div class="side-icon">◉</div><div><strong>How It Works</strong><span>DH Pixels production process</span></div></a>
+    <a class="side-link" href="scala-premiere.html"><div class="side-icon">◈</div><div><strong>Scala Premiere</strong><span>Salt Shed premiere night</span></div></a>
+    <a class="side-link" href="kids-run-the-kitchen.html"><div class="side-icon">✦</div><div><strong>Kids Commercial</strong><span>Gale Street Inn case study</span></div></a>
+    <a class="side-link" href="#top" aria-current="page"><div class="side-icon">◉</div><div><strong>Anchor</strong><span>Meditation app commercial</span></div></a>
+    <a class="side-link" href="index.html#blog"><div class="side-icon">▤</div><div><strong>Blog</strong><span>Production notes and ideas</span></div></a>
+    <a class="side-link" href="#contact" data-package="Quick Contact"><div class="side-icon">✉</div><div><strong>Contact</strong><span>Start the next project</span></div></a>
+  </nav>
+  <div class="side-footer"><div><strong>Email:</strong> info@dhpixels.com</div><div><strong>Phone:</strong> <a href="tel:17732456956">(773) 245-6956</a></div><div>Chicago based, available nationally.</div><a class="call-cta" href="#contact" data-package="Quick Contact">Start A Project &rarr;</a></div>
+</aside>
+
+<header class="nav"><a class="brand" href="index.html"><span class="brand-mark">DH</span><span>Pixels</span></a><label class="menu-button" for="menu-check" aria-label="Open navigation"><div class="menu-lines"><span></span><span></span><span></span></div></label></header>
+
+<main>
+  <section class="hero" id="top">
+    <div class="hero-bg"><img src="anchor-images/DSC04969.webp" alt="Joe filming Rick on the couch"></div>
+    <div class="hero-inner">
+<div class="kicker-row"><span class="kicker-dot"></span><span class="kicker">Case Study / Anchor / Meditation App</span></div>
+<h1>That calm lasted<br><span class="red">six seconds.</span></h1>
+      <div class="hero-bottom">
+<p class="hero-copy">He takes a deep breath. His shoulders drop. Then his phone goes off. We shot a commercial for Anchor about what happens the second you finish meditating.</p>
+<div class="stat-row"><div class="stat"><strong>8A</strong><span>Call time</span></div><div class="stat"><strong>02</strong><span>Cameras</span></div><div class="stat"><strong>03</strong><span>Edits</span></div></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="video-section">
+<div class="video-head"><div><div class="mark"></div><div class="eyebrow">Commercial Stills</div><h2>Meditation vs. Real Life.</h2></div><p class="copy">The first few seconds could pass for a guided meditation. Then you see the look on Rick’s face.</p></div>
+<div class="frames"><img src="anchor-images/1204 (1)(3).webp" alt="Rick grimacing in pain"><img src="anchor-images/1204 (1)(2).webp" alt="Rick checking his phone"><img src="anchor-images/1204 (1)(1).webp" alt="Rick in traffic"><img src="anchor-images/1204 (1)(4).webp" alt="Rick by the water"></div>
+<div class="video-meta"><div class="meta-card"><strong>Project</strong>Anchor</div><div class="meta-card"><strong>Format</strong>App commercial + social cutdowns</div><div class="meta-card"><strong>DH Pixels</strong>Production, cinematography and editing</div></div>
+  </section>
+
+  <section class="section">
+    <div class="section-inner story-layout">
+<div class="story-sticky"><div class="mark"></div><div class="eyebrow">The Story</div><h2>We’ve all been that guy.</h2><div class="pull-quote">“Lasted almost six seconds.”</div></div>
+      <div class="story-body">
+<div class="story-block"><p><strong>I wanted you to believe he had his whole day figured out.</strong> You know that feeling when you finally get a quiet minute to yourself? That’s where we started with Chris James, the founder of Anchor.</p></div>
+<div class="story-block"><p>We shot at Chris’s house. One of the first things we had to figure out was where to put the camera. The piano was staying put, so we worked off the opposite wall and kept it to the right of the frame.</p></div>
+<div class="story-block"><p>I’ve known Rick Adams for years. Getting to put him in this spot was the fun part for me. All we needed was that little shift in his face when the phone went off.</p></div>
+<div class="story-block"><p>Joe Couri and I covered the scene from two angles. The wide shot gives you a minute to settle into the room. The close-up lets you catch the exact second Rick loses his patience.</p></div>
+<div class="story-block"><p>That’s the question behind the spot. How much of that calm can you take with you when the emails, the texts and the traffic start up again?</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section storyboard-section">
+    <div class="section-inner storyboard-grid">
+<div class="storyboard-copy"><div><div class="mark"></div><div class="eyebrow">Storyboard &amp; Shot Planning</div><h2>Where do we cut?</h2><p class="copy">We mapped out three ways to break the silence. A stubbed toe. A sip of cold coffee. A phone going off. Each version needed a slightly different setup.</p></div><ul class="board-list"><li><strong>Wide shot</strong> Give Rick room to settle in.</li><li><strong>Close-up</strong> Hold on his face for one extra beat.</li><li><strong>Insert</strong> Show what interrupted him.</li></ul></div>
+<div class="monitor"><img src="anchor-images/IMG_6657 2.webp" alt="The camera monitor frames Rick meditating"></div>
+    </div>
+  </section>
+
+  <section class="section alt">
+    <div class="section-inner">
+<div class="gallery-head"><div><div class="mark"></div><div class="eyebrow">Behind the Scenes</div><h2>On set with Anchor.</h2></div><p class="copy">Joe and I started with a softbox by the couch. Outside, Joe picked up a gold reflector and I put the FX9 on my shoulder.</p></div>
+<div class="crew"><img src="anchor-images/DSC04951.webp" alt="Andrew Harris checking the monitor"><img src="anchor-images/DSC04965.webp" alt="Joe Couri shooting beside the softbox"><img src="anchor-images/DSC04956.webp" alt="Sony FX9 on set"><img src="anchor-images/DSC04960.webp" alt="Joe filming Rick across the couch"><img src="anchor-images/IMG_2249 2.webp" alt="Andrew filming Rick outdoors as Joe holds a reflector"></div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="section-inner">
+<div class="gallery-head"><div><div class="mark"></div><div class="eyebrow">Production Breakdown</div><h2>One spot. Three cuts.</h2></div><p class="copy">We planned the full commercial and the 30 and 15 second versions together. Even the shortest cut needed a little quiet up front.</p></div>
+<div class="process-grid"><article class="process-card"><div class="number">01</div><h3>Performance</h3><p>Rick plays the meditation straight. The smaller his reaction, the funnier the interruption feels.</p></article><article class="process-card"><div class="number">02</div><h3>Camera</h3><p>We paired the Sony FX9 with the FX2 so both angles would catch the same breath and the same reaction.</p></article><article class="process-card"><div class="number">03</div><h3>Framing</h3><p>We kept Rick and the key action inside a vertical crop so the joke would still read on a phone.</p></article><article class="process-card"><div class="number">04</div><h3>Sound</h3><p>The phone gets the first punchline. We leave a beat for Rick’s expression before the voiceover comes in.</p></article></div>
+    </div>
+  </section>
+
+<section class="cta"><div class="cta-inner"><div class="eyebrow">Work With DH Pixels</div><h2>What made you build your app?</h2><p class="copy">Tell us about the moment that gave you the idea. That might be the opening shot.</p><a class="btn primary" href="#contact" data-package="Quick Contact">Start A Project →</a></div></section>
+
+  <section class="contact-wrap" id="contact"><div class="contact-card modal-contact-card"><div class="modal-contact-copy"><div class="eyebrow">Start A Project</div><h2>Your brand should not look average.</h2><p class="copy">Need a brand film, campaign, documentary, commercial photography, podcast, recurring content system, internal training video, corporate media, or creative plan? Reach out directly and we will figure out the right package.</p><div class="actions modal-contact-actions"><button class="btn btn-red" type="button" data-package="Quick Contact">Quick Contact</button><a class="btn" href="dhpixels_services_packages_page.html#packages">View Packages</a></div></div></div></section>
+</main>
+
+<footer class="footer"><div class="wrap"><div>DH Pixels · Stories That Move People</div><div>Chicago Video Production · Brand Films · Documentary · Commercial Content</div></div></footer>
+
+<div class="modalOverlay" id="quoteModal" aria-hidden="true"><div class="quoteModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle"><button class="closeModal" type="button" aria-label="Close quote window">×</button><div class="modalKicker">Contact DH Pixels</div><h2 id="modalTitle">How do you want to reach out?</h2><p class="modalCopy">Call, text, or email Andrew directly and we will figure out the right scope, timeline, and next step.</p><div class="contactOptions"><a class="contactOption" href="tel:17732456956"><b>Call Now</b><span>(773) 245-6956</span></a><a class="contactOption" href="sms:17732456956"><b>Text Andrew</b><span>(773) 245-6956</span></a><a class="contactOption" href="dhpixels_services_packages_page.html#packages"><b>View Packages + Pricing</b><span>Service packages and starting ranges</span></a><a class="contactOption" id="emailLink" href="mailto:info@dhpixels.com"><b>Email</b><span>info@dhpixels.com</span></a></div></div></div>
+
+<script>
+(() => { const menu = document.querySelector('.menu-check'); if (!menu) return; const closeMenu = () => { menu.checked = false; }; document.querySelectorAll('.side-link, .call-cta').forEach((link) => { link.addEventListener('click', closeMenu); }); window.addEventListener('pageshow', closeMenu); window.addEventListener('pagehide', closeMenu); window.addEventListener('keydown', (event) => { if (event.key === 'Escape') closeMenu(); }); })();
+</script>
+<script>
+(() => { const modal = document.getElementById('quoteModal'); if (!modal) return; const closeBtn = modal.querySelector('.closeModal'); const emailLink = document.getElementById('emailLink'); function openModal(name){ emailLink.href = 'mailto:info@dhpixels.com?subject=' + encodeURIComponent('DH Pixels inquiry: ' + (name || 'Project')); modal.classList.add('active'); modal.setAttribute('aria-hidden','false'); document.body.style.overflow = 'hidden'; } function closeModal(){ modal.classList.remove('active'); modal.setAttribute('aria-hidden','true'); document.body.style.overflow = ''; } document.querySelectorAll('[data-package]').forEach((button) => { button.addEventListener('click', (event) => { event.preventDefault(); openModal(button.dataset.package); }); }); closeBtn.addEventListener('click', closeModal); modal.addEventListener('click', (event) => { if(event.target === modal) closeModal(); }); document.addEventListener('keydown', (event) => { if(event.key === 'Escape') closeModal(); }); })();
+</script>
+</body>
+</html>
